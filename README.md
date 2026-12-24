@@ -284,5 +284,4 @@ AI assistants were used during development for project scaffolding, code review/
    *What was checked/corrected:* Converted the HTML reference to responsive React components with light default + dark mode toggle, fixed SVG attribute casing for React, changed the seeded demo greeting to `User`, and verified the production build with `npm run build`.
 
 ## Author
-
-**Your Name** — Individual MERN Stack Project
+**Roshni** 
